@@ -1,9 +1,9 @@
 <h1 align =center> Hi there 👋 I'm Amin Koupaie</h1>
-<h3 align =center> An ambitious junior frontend web developer.</h3>
+<h3 align =center> An ambitious junior Network Associate and a web developer.</h3>
 <h3> About me </h3>
-- 🔭 I’m currently working on Educational React Project to develope an expense tracker<br>
+- 🔭 I’m currently working on network labs and linux servers<br>
 - 🌱 Also, i’m learning React JS via projects<br>
-- 👯 I’m looking to collaborate on frontend web development projects as junior developer<br>
+- 👯 I’m looking to collaborate on network projects as junior engineer<br>
 - 🤔 Any career advice is welcomed.<br>
 - 📫 You can email me at amin.aoka@gmail.com<br>
 <h3 align="left">Languages and Tools:</h3>

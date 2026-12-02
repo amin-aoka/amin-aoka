@@ -1,5 +1,5 @@
 <h1 align =center> Hi there 👋 I'm Amin Koupaie</h1>
-<h3 align =center> An ambitious junior Network Associate and a web developer.</h3>
+<h3 align =center> A Network Associate and a web developer.</h3>
 <h3> About me </h3>
 - 🔭 I’m currently working on network labs and linux servers<br>
 - 🌱 Also, i’m learning React JS via projects<br>

@@ -8,6 +8,7 @@
 - 📫 You can email me at amin.aoka@gmail.com<br>
 <h3 align="left">Languages and Tools:</h3>
 <span><img width=80 height=80 src = "Ubuntu.png">
+<span><img width=80 height=80 src = "Cisco.png">
 <span><img width=80 height=80 src = "html.jpg">
 <span><img width=80 height=80 src = "css.jpg"> 
 <img width=80 height=80 src = "js.jpg">
